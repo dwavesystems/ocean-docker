@@ -125,6 +125,7 @@ jobs:
     executor:
       name: win/server-2025
       shell: bash -eo pipefail
+      version: "2026.05.1"
 
     environment:
       ARCH: amd64
