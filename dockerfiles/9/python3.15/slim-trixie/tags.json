@@ -1,0 +1,17 @@
+{
+  "canonical_tag": "9.6.0-python3.15-slim-trixie",
+  "alias_tags": [
+    "9-python3.15-slim",
+    "9-python3.15-slim-trixie",
+    "9.6-python3.15-slim",
+    "9.6-python3.15-slim-trixie",
+    "9.6.0-python3.15-slim",
+    "python3.15-slim",
+    "python3.15-slim-trixie"
+  ],
+  "subtags": {
+    "ocean": "9.6.0",
+    "python": "3.15",
+    "platform": "slim-trixie"
+  }
+}

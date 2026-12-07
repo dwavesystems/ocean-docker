@@ -7,8 +7,8 @@ with quantum computers.
 
 ## Build Matrix
 
-- Ocean: [`9.5.0`](https://github.com/dwavesystems/dwave-ocean-sdk/releases/9.5.0)
-- Python: `3.11`, `3.12`, `3.13` (default), `3.14`
+- Ocean: [`9.6.0`](https://github.com/dwavesystems/dwave-ocean-sdk/releases/9.6.0)
+- Python: `3.11`, `3.12`, `3.13`, `3.14` (default), `3.15`
 - Platform:
     [`trixie`](https://wiki.debian.org/DebianTrixie) (default),
     `slim-trixie` (minimal trixie),
@@ -33,128 +33,154 @@ Shared tags map to multi-platform/multi-architecture images.
 
 ### Simple Tags
 
-- [Ocean: `9.5.0`, Python: `3.11`, Platform: `slim-trixie`](https://github.com/dwavesystems/ocean-docker/blob/master/dockerfiles/9/python3.11/slim-trixie/Dockerfile)
+- [Ocean: `9.6.0`, Python: `3.11`, Platform: `slim-trixie`](https://github.com/dwavesystems/ocean-docker/blob/master/dockerfiles/9/python3.11/slim-trixie/Dockerfile)
   - `9-python3.11-slim`
   - `9-python3.11-slim-trixie`
-  - `9.5-python3.11-slim`
-  - `9.5-python3.11-slim-trixie`
-  - `9.5.0-python3.11-slim`
-  - `9.5.0-python3.11-slim-trixie`
+  - `9.6-python3.11-slim`
+  - `9.6-python3.11-slim-trixie`
+  - `9.6.0-python3.11-slim`
+  - `9.6.0-python3.11-slim-trixie`
   - `python3.11-slim`
   - `python3.11-slim-trixie`
 
-- [Ocean: `9.5.0`, Python: `3.11`, Platform: `trixie`](https://github.com/dwavesystems/ocean-docker/blob/master/dockerfiles/9/python3.11/trixie/Dockerfile)
+- [Ocean: `9.6.0`, Python: `3.11`, Platform: `trixie`](https://github.com/dwavesystems/ocean-docker/blob/master/dockerfiles/9/python3.11/trixie/Dockerfile)
   - `9-python3.11-trixie`
-  - `9.5-python3.11-trixie`
-  - `9.5.0-python3.11-trixie`
+  - `9.6-python3.11-trixie`
+  - `9.6.0-python3.11-trixie`
   - `python3.11-trixie`
 
-- [Ocean: `9.5.0`, Python: `3.11`, Platform: `windowsservercore`](https://github.com/dwavesystems/ocean-docker/blob/master/dockerfiles/9/python3.11/windowsservercore/Dockerfile)
+- [Ocean: `9.6.0`, Python: `3.11`, Platform: `windowsservercore`](https://github.com/dwavesystems/ocean-docker/blob/master/dockerfiles/9/python3.11/windowsservercore/Dockerfile)
   - `9-python3.11-windowsservercore`
-  - `9.5-python3.11-windowsservercore`
-  - `9.5.0-python3.11-windowsservercore`
+  - `9.6-python3.11-windowsservercore`
+  - `9.6.0-python3.11-windowsservercore`
   - `python3.11-windowsservercore`
 
-- [Ocean: `9.5.0`, Python: `3.12`, Platform: `slim-trixie`](https://github.com/dwavesystems/ocean-docker/blob/master/dockerfiles/9/python3.12/slim-trixie/Dockerfile)
+- [Ocean: `9.6.0`, Python: `3.12`, Platform: `slim-trixie`](https://github.com/dwavesystems/ocean-docker/blob/master/dockerfiles/9/python3.12/slim-trixie/Dockerfile)
   - `9-python3.12-slim`
   - `9-python3.12-slim-trixie`
-  - `9.5-python3.12-slim`
-  - `9.5-python3.12-slim-trixie`
-  - `9.5.0-python3.12-slim`
-  - `9.5.0-python3.12-slim-trixie`
+  - `9.6-python3.12-slim`
+  - `9.6-python3.12-slim-trixie`
+  - `9.6.0-python3.12-slim`
+  - `9.6.0-python3.12-slim-trixie`
   - `python3.12-slim`
   - `python3.12-slim-trixie`
 
-- [Ocean: `9.5.0`, Python: `3.12`, Platform: `trixie`](https://github.com/dwavesystems/ocean-docker/blob/master/dockerfiles/9/python3.12/trixie/Dockerfile)
+- [Ocean: `9.6.0`, Python: `3.12`, Platform: `trixie`](https://github.com/dwavesystems/ocean-docker/blob/master/dockerfiles/9/python3.12/trixie/Dockerfile)
   - `9-python3.12-trixie`
-  - `9.5-python3.12-trixie`
-  - `9.5.0-python3.12-trixie`
+  - `9.6-python3.12-trixie`
+  - `9.6.0-python3.12-trixie`
   - `python3.12-trixie`
 
-- [Ocean: `9.5.0`, Python: `3.12`, Platform: `windowsservercore`](https://github.com/dwavesystems/ocean-docker/blob/master/dockerfiles/9/python3.12/windowsservercore/Dockerfile)
+- [Ocean: `9.6.0`, Python: `3.12`, Platform: `windowsservercore`](https://github.com/dwavesystems/ocean-docker/blob/master/dockerfiles/9/python3.12/windowsservercore/Dockerfile)
   - `9-python3.12-windowsservercore`
-  - `9.5-python3.12-windowsservercore`
-  - `9.5.0-python3.12-windowsservercore`
+  - `9.6-python3.12-windowsservercore`
+  - `9.6.0-python3.12-windowsservercore`
   - `python3.12-windowsservercore`
 
-- [Ocean: `9.5.0`, Python: `3.13`, Platform: `slim-trixie`](https://github.com/dwavesystems/ocean-docker/blob/master/dockerfiles/9/python3.13/slim-trixie/Dockerfile)
+- [Ocean: `9.6.0`, Python: `3.13`, Platform: `slim-trixie`](https://github.com/dwavesystems/ocean-docker/blob/master/dockerfiles/9/python3.13/slim-trixie/Dockerfile)
   - `9-python3.13-slim`
   - `9-python3.13-slim-trixie`
-  - `9-slim`
-  - `9-slim-trixie`
-  - `9.5-python3.13-slim`
-  - `9.5-python3.13-slim-trixie`
-  - `9.5-slim`
-  - `9.5-slim-trixie`
-  - `9.5.0-python3.13-slim`
-  - `9.5.0-python3.13-slim-trixie`
-  - `9.5.0-slim`
-  - `9.5.0-slim-trixie`
+  - `9.6-python3.13-slim`
+  - `9.6-python3.13-slim-trixie`
+  - `9.6.0-python3.13-slim`
+  - `9.6.0-python3.13-slim-trixie`
   - `python3.13-slim`
   - `python3.13-slim-trixie`
+
+- [Ocean: `9.6.0`, Python: `3.13`, Platform: `trixie`](https://github.com/dwavesystems/ocean-docker/blob/master/dockerfiles/9/python3.13/trixie/Dockerfile)
+  - `9-python3.13-trixie`
+  - `9.6-python3.13-trixie`
+  - `9.6.0-python3.13-trixie`
+  - `python3.13-trixie`
+
+- [Ocean: `9.6.0`, Python: `3.13`, Platform: `windowsservercore`](https://github.com/dwavesystems/ocean-docker/blob/master/dockerfiles/9/python3.13/windowsservercore/Dockerfile)
+  - `9-python3.13-windowsservercore`
+  - `9.6-python3.13-windowsservercore`
+  - `9.6.0-python3.13-windowsservercore`
+  - `python3.13-windowsservercore`
+
+- [Ocean: `9.6.0`, Python: `3.14`, Platform: `slim-trixie`](https://github.com/dwavesystems/ocean-docker/blob/master/dockerfiles/9/python3.14/slim-trixie/Dockerfile)
+  - `9-python3.14-slim`
+  - `9-python3.14-slim-trixie`
+  - `9-slim`
+  - `9-slim-trixie`
+  - `9.6-python3.14-slim`
+  - `9.6-python3.14-slim-trixie`
+  - `9.6-slim`
+  - `9.6-slim-trixie`
+  - `9.6.0-python3.14-slim`
+  - `9.6.0-python3.14-slim-trixie`
+  - `9.6.0-slim`
+  - `9.6.0-slim-trixie`
+  - `python3.14-slim`
+  - `python3.14-slim-trixie`
   - `slim`
   - `slim-trixie`
 
-- [Ocean: `9.5.0`, Python: `3.13`, Platform: `trixie`](https://github.com/dwavesystems/ocean-docker/blob/master/dockerfiles/9/python3.13/trixie/Dockerfile)
-  - `9-python3.13-trixie`
+- [Ocean: `9.6.0`, Python: `3.14`, Platform: `trixie`](https://github.com/dwavesystems/ocean-docker/blob/master/dockerfiles/9/python3.14/trixie/Dockerfile)
+  - `9-python3.14-trixie`
   - `9-trixie`
-  - `9.5-python3.13-trixie`
-  - `9.5-trixie`
-  - `9.5.0-python3.13-trixie`
-  - `9.5.0-trixie`
-  - `python3.13-trixie`
+  - `9.6-python3.14-trixie`
+  - `9.6-trixie`
+  - `9.6.0-python3.14-trixie`
+  - `9.6.0-trixie`
+  - `python3.14-trixie`
   - `trixie`
 
-- [Ocean: `9.5.0`, Python: `3.13`, Platform: `windowsservercore`](https://github.com/dwavesystems/ocean-docker/blob/master/dockerfiles/9/python3.13/windowsservercore/Dockerfile)
-  - `9-python3.13-windowsservercore`
+- [Ocean: `9.6.0`, Python: `3.14`, Platform: `windowsservercore`](https://github.com/dwavesystems/ocean-docker/blob/master/dockerfiles/9/python3.14/windowsservercore/Dockerfile)
+  - `9-python3.14-windowsservercore`
   - `9-windowsservercore`
-  - `9.5-python3.13-windowsservercore`
-  - `9.5-windowsservercore`
-  - `9.5.0-python3.13-windowsservercore`
-  - `9.5.0-windowsservercore`
-  - `python3.13-windowsservercore`
+  - `9.6-python3.14-windowsservercore`
+  - `9.6-windowsservercore`
+  - `9.6.0-python3.14-windowsservercore`
+  - `9.6.0-windowsservercore`
+  - `python3.14-windowsservercore`
   - `windowsservercore`
 
-- [Ocean: `9.5.0`, Python: `3.14`, Platform: `slim-trixie`](https://github.com/dwavesystems/ocean-docker/blob/master/dockerfiles/9/python3.14/slim-trixie/Dockerfile)
-  - `9-python3.14-slim`
-  - `9-python3.14-slim-trixie`
-  - `9.5-python3.14-slim`
-  - `9.5-python3.14-slim-trixie`
-  - `9.5.0-python3.14-slim`
-  - `9.5.0-python3.14-slim-trixie`
-  - `python3.14-slim`
-  - `python3.14-slim-trixie`
+- [Ocean: `9.6.0`, Python: `3.15`, Platform: `slim-trixie`](https://github.com/dwavesystems/ocean-docker/blob/master/dockerfiles/9/python3.15/slim-trixie/Dockerfile)
+  - `9-python3.15-slim`
+  - `9-python3.15-slim-trixie`
+  - `9.6-python3.15-slim`
+  - `9.6-python3.15-slim-trixie`
+  - `9.6.0-python3.15-slim`
+  - `9.6.0-python3.15-slim-trixie`
+  - `python3.15-slim`
+  - `python3.15-slim-trixie`
 
-- [Ocean: `9.5.0`, Python: `3.14`, Platform: `trixie`](https://github.com/dwavesystems/ocean-docker/blob/master/dockerfiles/9/python3.14/trixie/Dockerfile)
-  - `9-python3.14-trixie`
-  - `9.5-python3.14-trixie`
-  - `9.5.0-python3.14-trixie`
-  - `python3.14-trixie`
+- [Ocean: `9.6.0`, Python: `3.15`, Platform: `trixie`](https://github.com/dwavesystems/ocean-docker/blob/master/dockerfiles/9/python3.15/trixie/Dockerfile)
+  - `9-python3.15-trixie`
+  - `9.6-python3.15-trixie`
+  - `9.6.0-python3.15-trixie`
+  - `python3.15-trixie`
 
-- [Ocean: `9.5.0`, Python: `3.14`, Platform: `windowsservercore`](https://github.com/dwavesystems/ocean-docker/blob/master/dockerfiles/9/python3.14/windowsservercore/Dockerfile)
-  - `9-python3.14-windowsservercore`
-  - `9.5-python3.14-windowsservercore`
-  - `9.5.0-python3.14-windowsservercore`
-  - `python3.14-windowsservercore`
+- [Ocean: `9.6.0`, Python: `3.15`, Platform: `windowsservercore`](https://github.com/dwavesystems/ocean-docker/blob/master/dockerfiles/9/python3.15/windowsservercore/Dockerfile)
+  - `9-python3.15-windowsservercore`
+  - `9.6-python3.15-windowsservercore`
+  - `9.6.0-python3.15-windowsservercore`
+  - `python3.15-windowsservercore`
 
 
 ### Shared Tags
 
-- `9-python3.11`, `9.5-python3.11`, `9.5.0-python3.11`, `python3.11`
-  - [`9.5.0-python3.11-trixie`](https://github.com/dwavesystems/ocean-docker/blob/master/dockerfiles/9/python3.11/trixie/Dockerfile)
-  - [`9.5.0-python3.11-windowsservercore`](https://github.com/dwavesystems/ocean-docker/blob/master/dockerfiles/9/python3.11/windowsservercore/Dockerfile)
+- `9-python3.11`, `9.6-python3.11`, `9.6.0-python3.11`, `python3.11`
+  - [`9.6.0-python3.11-trixie`](https://github.com/dwavesystems/ocean-docker/blob/master/dockerfiles/9/python3.11/trixie/Dockerfile)
+  - [`9.6.0-python3.11-windowsservercore`](https://github.com/dwavesystems/ocean-docker/blob/master/dockerfiles/9/python3.11/windowsservercore/Dockerfile)
 
-- `9-python3.12`, `9.5-python3.12`, `9.5.0-python3.12`, `python3.12`
-  - [`9.5.0-python3.12-trixie`](https://github.com/dwavesystems/ocean-docker/blob/master/dockerfiles/9/python3.12/trixie/Dockerfile)
-  - [`9.5.0-python3.12-windowsservercore`](https://github.com/dwavesystems/ocean-docker/blob/master/dockerfiles/9/python3.12/windowsservercore/Dockerfile)
+- `9-python3.12`, `9.6-python3.12`, `9.6.0-python3.12`, `python3.12`
+  - [`9.6.0-python3.12-trixie`](https://github.com/dwavesystems/ocean-docker/blob/master/dockerfiles/9/python3.12/trixie/Dockerfile)
+  - [`9.6.0-python3.12-windowsservercore`](https://github.com/dwavesystems/ocean-docker/blob/master/dockerfiles/9/python3.12/windowsservercore/Dockerfile)
 
-- `9`, `9-python3.13`, `9.5`, `9.5-python3.13`, `9.5.0`, `9.5.0-python3.13`, `latest`, `python3.13`
-  - [`9.5.0-python3.13-trixie`](https://github.com/dwavesystems/ocean-docker/blob/master/dockerfiles/9/python3.13/trixie/Dockerfile)
-  - [`9.5.0-python3.13-windowsservercore`](https://github.com/dwavesystems/ocean-docker/blob/master/dockerfiles/9/python3.13/windowsservercore/Dockerfile)
+- `9-python3.13`, `9.6-python3.13`, `9.6.0-python3.13`, `python3.13`
+  - [`9.6.0-python3.13-trixie`](https://github.com/dwavesystems/ocean-docker/blob/master/dockerfiles/9/python3.13/trixie/Dockerfile)
+  - [`9.6.0-python3.13-windowsservercore`](https://github.com/dwavesystems/ocean-docker/blob/master/dockerfiles/9/python3.13/windowsservercore/Dockerfile)
 
-- `9-python3.14`, `9.5-python3.14`, `9.5.0-python3.14`, `python3.14`
-  - [`9.5.0-python3.14-trixie`](https://github.com/dwavesystems/ocean-docker/blob/master/dockerfiles/9/python3.14/trixie/Dockerfile)
-  - [`9.5.0-python3.14-windowsservercore`](https://github.com/dwavesystems/ocean-docker/blob/master/dockerfiles/9/python3.14/windowsservercore/Dockerfile)
+- `9`, `9-python3.14`, `9.6`, `9.6-python3.14`, `9.6.0`, `9.6.0-python3.14`, `latest`, `python3.14`
+  - [`9.6.0-python3.14-trixie`](https://github.com/dwavesystems/ocean-docker/blob/master/dockerfiles/9/python3.14/trixie/Dockerfile)
+  - [`9.6.0-python3.14-windowsservercore`](https://github.com/dwavesystems/ocean-docker/blob/master/dockerfiles/9/python3.14/windowsservercore/Dockerfile)
+
+- `9-python3.15`, `9.6-python3.15`, `9.6.0-python3.15`, `python3.15`
+  - [`9.6.0-python3.15-trixie`](https://github.com/dwavesystems/ocean-docker/blob/master/dockerfiles/9/python3.15/trixie/Dockerfile)
+  - [`9.6.0-python3.15-windowsservercore`](https://github.com/dwavesystems/ocean-docker/blob/master/dockerfiles/9/python3.15/windowsservercore/Dockerfile)
 
 
 

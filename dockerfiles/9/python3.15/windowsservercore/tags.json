@@ -1,0 +1,13 @@
+{
+  "canonical_tag": "9.6.0-python3.15-windowsservercore",
+  "alias_tags": [
+    "9-python3.15-windowsservercore",
+    "9.6-python3.15-windowsservercore",
+    "python3.15-windowsservercore"
+  ],
+  "subtags": {
+    "ocean": "9.6.0",
+    "python": "3.15",
+    "platform": "windowsservercore"
+  }
+}
