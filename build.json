@@ -1,7 +1,7 @@
 {
     "matrix": {
         "ocean": [null, "{ocean.major}", "{ocean.minor}", "{ocean.patch}"],
-        "python": [null, "3.11", "3.12", "3.13", "3.14"],
+        "python": [null, "3.11", "3.12", "3.13", "3.14", "3.15"],
         "platform": ["trixie", "slim-trixie", "slim", "windowsservercore"]
     },
     "exclude": [],
@@ -16,7 +16,7 @@
     },
     "defaults": {
         "ocean": "{ocean.patch}",
-        "python": "3.13"
+        "python": "3.14"
     },
     "template": {
         "Dockerfile-linux-slim.template": [
@@ -32,7 +32,7 @@
     "shared": {
         "matrix": {
             "ocean": [null, "{ocean.major}", "{ocean.minor}", "{ocean.patch}"],
-            "python": [null, "3.11", "3.12", "3.13", "3.14"],
+            "python": [null, "3.11", "3.12", "3.13", "3.14", "3.15"],
             "platform": [null]
         },
         "contracted": [
